@@ -1,1 +1,1 @@
-Welcome to the mortar-hello-world wiki!
+Welcome to the https://github.com/Cristie/mortar-hello-world[mortar-hello-world] Wiki.
